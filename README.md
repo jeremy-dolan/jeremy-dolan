@@ -32,6 +32,8 @@
 - [sleep-report](https://github.com/jeremy-dolan/sleep-report): report macOS
   sleep and wake activity (dark wakes, wake causes, sleep blockers, and
   per-process CPU and network during sleep)
+- [launchtab](https://github.com/jeremy-dolan/launchtab): "crontab for
+  launchd", a friendly front-end for managing LaunchAgents on macOS.
 - [photo-sync-helper](https://github.com/jeremy-dolan/photo-sync-helper):
   restore iPhone favorites and albums after a USB import to Photos.app
 
